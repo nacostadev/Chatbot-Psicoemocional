@@ -1,0 +1,16 @@
+# Streamlit secrets (highly sensitive - contains credentials)
+.streamlit/secrets.toml
+
+# Google Cloud Service Account JSON credentials
+*.json
+
+# Local Excel databases (backup)
+Data_Tesis_Bienestar_2026.xlsx
+
+# Python cache & virtual environment files
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
